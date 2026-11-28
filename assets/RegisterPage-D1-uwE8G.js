@@ -1,1 +1,0 @@
-import{_ as e}from"./LoginPage.vue_vue_type_script_setup_true_lang-DEcgh9Ht.js";import{d as o,q as r,b as t}from"./index-fP_1tCgs.js";import"./arrow-left-YGvBv5mw.js";const p=o({__name:"RegisterPage",setup(a){return(s,_)=>(t(),r(e))}});export{p as default};
