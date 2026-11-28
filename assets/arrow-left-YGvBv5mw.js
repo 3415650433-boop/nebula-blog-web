@@ -1,1 +1,1 @@
-aW1wb3J0e2MgYXMgZX1mcm9tIi4vaW5kZXgtZlBfMXRDZ3MuanMiO2NvbnN0IHI9ZSgiQXJyb3dMZWZ0SWNvbiIsW1sicGF0aCIse2Q6Im0xMiAxOS03LTcgNy03IixrZXk6IjFsNzI5biJ9XSxbInBhdGgiLHtkOiJNMTkgMTJINSIsa2V5OiJ4M3gwemwifV1dKTtleHBvcnR7ciBhcyBBfTsK
+import{c as e}from"./index-fP_1tCgs.js";const r=e("ArrowLeftIcon",[["path",{d:"m12 19-7-7 7-7",key:"1l729n"}],["path",{d:"M19 12H5",key:"x3x0zl"}]]);export{r as A};

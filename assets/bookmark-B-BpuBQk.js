@@ -1,1 +1,1 @@
-aW1wb3J0e2MgYXMgb31mcm9tIi4vaW5kZXgtZlBfMXRDZ3MuanMiO2NvbnN0IGM9bygiQm9va21hcmtJY29uIixbWyJwYXRoIix7ZDoibTE5IDIxLTctNC03IDRWNWEyIDIgMCAwIDEgMi0yaDEwYTIgMiAwIDAgMSAyIDJ2MTZ6IixrZXk6IjFmeTNoayJ9XV0pO2V4cG9ydHtjIGFzIEJ9Owo=
+import{c as o}from"./index-fP_1tCgs.js";const c=o("BookmarkIcon",[["path",{d:"m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z",key:"1fy3hk"}]]);export{c as B};
